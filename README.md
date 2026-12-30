@@ -19,7 +19,7 @@ I run production Kubernetes platforms across AWS and Huawei Cloud at QBS Co. I f
 - ☁️ I operate EKS, ECS Fargate and Huawei Cloud CCE in production
 - 🤖 I build MCP servers and agentic workflows for log analysis and incident triage
 - 🛠️ I write internal tools and services in Go and Python
-- 🎓 B.S. in Computer Science
+- 🎓 B.S. in Computer Science, Iqra University
 
 ## 🏆 Key achievements
 
