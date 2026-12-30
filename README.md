@@ -62,10 +62,6 @@ I run production Kubernetes platforms across AWS and Huawei Cloud at QBS Co. I f
 - **Internal tools:** built a live dependency graph of Kubernetes pods and services
 - **Backend:** built a Go (Gin) microservice for video stream ingestion that feeds AI workloads
 
-## 📊 Contributions
-
-![Maisam's recent GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=maisamsidd&theme=github-compact&hide_border=true&area=true)
-
 ## 🤝 Let's connect
 
 Want to talk about Kubernetes, platform engineering or AI for operations? Message me on [LinkedIn](https://www.linkedin.com/in/maisam07).
